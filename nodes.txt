@@ -1,6 +1,6 @@
-# Updated at 2026-11-28 19:17:03 UTC
-trojan://WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0@43.156.36.253:443?sni=43.156.36.253#%5BTROJAN%5D%2043.156.36.253%3A443
+# Updated at 2026-11-29 01:45:05 UTC
 trojan://38f169d6-d202-4b1b-8db8-e6eb1648f5cf@43.160.197.160:443?sni=43.160.197.160#%5BTROJAN%5D%2043.160.197.160%3A443
+trojan://WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0@43.156.36.253:443?sni=43.156.36.253#%5BTROJAN%5D%2043.156.36.253%3A443
 trojan://162534@138.124.111.115:443?sni=cchh2.pages.dev#%5BTROJAN%5D%20138.124.111.115%3A443
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.63:19999#[SS] 202.50.253.63:19999
 vless://b4ec7f6b-b41e-4018-9f76-19204e138db9@139.162.91.182:443?security=tls&sni=itunes.apple.com&allowInsecure=1&type=ws&path=/ws&host=itunes.apple.com#%5BVLESS%5D%20139.162.91.182%3A443
@@ -17,5 +17,4 @@ vless://87ff88cc-5c1f-4f46-86b8-c43f55b71dd2@172.104.186.185:443?security=tls&sn
 vless://a15c47e7-0d24-4e82-a759-891d0e951a01@172.235.36.11:443?security=tls&sni=itunes.apple.com&allowInsecure=1&type=ws&path=/ws&host=itunes.apple.com#%5BVLESS%5D%20172.235.36.11%3A443
 vless://e9923122-5d88-43f1-8548-5771d7750ef5@216.236.51.44:1891?security=tls&sni=senflarelink-node-71i.pages.dev&allowInsecure=1&type=ws&path=/&host=senflarelink-node-71i.pages.dev#%5BVLESS%5D%20216.236.51.44%3A1891
 vless://e6552569-97ce-430c-a324-53ad1c546e05@38.207.172.59:28418?security=tls&sni=op.gg&allowInsecure=1#%5BVLESS%5D%2038.207.172.59%3A28418
-vless://330a570e-c0ba-4a9d-8e37-d20540cc8eaa@jp2mqtt.jumpernode.site:443?security=tls&sni=stg.nvbugspro.nvidia.com&allowInsecure=1#%5BVLESS%5D%20jp2mqtt.jumpernode.site%3A443
 vmess://eyJ2IjogIjIiLCAicHMiOiAiW1ZNRVNTXSAxOTIuMC4yLjE6MSIsICJhZGQiOiAiMTkyLjAuMi4xIiwgInBvcnQiOiAiMSIsICJpZCI6ICI2YzZhMDYyNS1hYzNmLTRiZDgtOWNjOC0wNTQ1ZTRlMTE0MDkiLCAiYWlkIjogIjAiLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogIiIsICJzbmkiOiAiIn0=
