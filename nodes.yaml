@@ -17,15 +17,6 @@ proxies:
   skip-cert-verify: false
   sni: 43.156.36.253
   udp: true
-- name: '[TROJAN] 138.124.111.115:443'
-  type: trojan
-  server: 138.124.111.115
-  port: 443
-  password: '162534'
-  tls: true
-  skip-cert-verify: false
-  sni: cchh2.pages.dev
-  udp: true
 - name: '[SS] 202.50.253.63:19999'
   server: 202.50.253.63
   port: 19999
@@ -304,5 +295,5 @@ proxies:
   tls: false
   skip-cert-verify: false
   udp: true
-update_time: 2026-11-29 01:45:05 UTC
+update_time: 2026-11-29 11:12:53 UTC
 source: auto-fetched
