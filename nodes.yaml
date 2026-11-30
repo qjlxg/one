@@ -304,5 +304,5 @@ proxies:
   tls: false
   skip-cert-verify: false
   udp: true
-update_time: 2026-11-30 02:19:14 UTC
+update_time: 2026-11-30 12:36:24 UTC
 source: auto-fetched
