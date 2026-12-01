@@ -1,13 +1,4 @@
 proxies:
-- name: '[TROJAN] 202.61.195.167:443'
-  type: trojan
-  server: 202.61.195.167
-  port: 443
-  password: '1234567890'
-  tls: true
-  skip-cert-verify: false
-  sni: kfm-bn0.pages.dev
-  udp: true
 - name: '[TROJAN] 43.160.197.160:443'
   type: trojan
   server: 43.160.197.160
@@ -16,6 +7,15 @@ proxies:
   tls: true
   skip-cert-verify: false
   sni: 43.160.197.160
+  udp: true
+- name: '[TROJAN] 202.61.195.167:443'
+  type: trojan
+  server: 202.61.195.167
+  port: 443
+  password: '1234567890'
+  tls: true
+  skip-cert-verify: false
+  sni: kfm-bn0.pages.dev
   udp: true
 - name: '[TROJAN] 43.156.36.253:443'
   type: trojan
@@ -304,5 +304,5 @@ proxies:
   tls: false
   skip-cert-verify: false
   udp: true
-update_time: 2026-11-30 12:36:24 UTC
+update_time: 2026-12-01 05:17:59 UTC
 source: auto-fetched
