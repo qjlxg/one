@@ -1,13 +1,13 @@
 proxies:
-- name: '[TROJAN] 43.160.197.160:443'
-  type: trojan
-  server: 43.160.197.160
+- name: '[VLESS] 136.148.208.221:443'
+  type: vless
+  server: 136.148.208.221
   port: 443
-  password: 38f169d6-d202-4b1b-8db8-e6eb1648f5cf
-  tls: true
-  skip-cert-verify: false
-  sni: 43.160.197.160
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
   udp: true
+  tls: true
+  servername: 136.148.208.221
+  skip-cert-verify: false
 - name: '[TROJAN] 202.61.195.167:443'
   type: trojan
   server: 202.61.195.167
@@ -17,14 +17,14 @@ proxies:
   skip-cert-verify: false
   sni: kfm-bn0.pages.dev
   udp: true
-- name: '[TROJAN] 43.156.36.253:443'
+- name: '[TROJAN] 43.160.197.160:443'
   type: trojan
-  server: 43.156.36.253
+  server: 43.160.197.160
   port: 443
-  password: WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0
+  password: 38f169d6-d202-4b1b-8db8-e6eb1648f5cf
   tls: true
   skip-cert-verify: false
-  sni: 43.156.36.253
+  sni: 43.160.197.160
   udp: true
 - name: '[SS] 202.50.253.63:19999'
   server: 202.50.253.63
@@ -140,26 +140,6 @@ proxies:
       Host: itunes.apple.com
     v2ray-http-upgrade: false
   udp: true
-- name: '[VLESS] 172.105.197.24:443'
-  server: 172.105.197.24
-  port: 443
-  type: vless
-  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
-  tls: true
-  tfo: false
-  skip-cert-verify: true
-  reality-opts:
-    public-key: EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms
-    short-id: 772bef67
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-    v2ray-http-upgrade: false
-  udp: true
 - name: '[VLESS] 172.104.48.162:443'
   server: 172.104.48.162
   port: 443
@@ -200,26 +180,6 @@ proxies:
       Host: itunes.apple.com
     v2ray-http-upgrade: false
   udp: true
-- name: '[VLESS] 172.233.142.149:443'
-  server: 172.233.142.149
-  port: 443
-  type: vless
-  uuid: 61e3954d-0d66-4b69-b6cd-9b4fc2352303
-  tls: true
-  tfo: false
-  skip-cert-verify: true
-  reality-opts:
-    public-key: f9D1ZzG6vP1HgjCaCIutbykWkab8VEDuitwuwaeuBgY
-    short-id: 4206512a
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-    v2ray-http-upgrade: false
-  udp: true
 - name: '[VLESS] 172.104.186.185:443'
   server: 172.104.186.185
   port: 443
@@ -231,6 +191,26 @@ proxies:
   reality-opts:
     public-key: xGPjO2ukRsGiMm-vAzcLcFYu5ivYe2paztFS64q3Bkw
     short-id: b29516da
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+    v2ray-http-upgrade: false
+  udp: true
+- name: '[VLESS] 172.233.142.149:443'
+  server: 172.233.142.149
+  port: 443
+  type: vless
+  uuid: 61e3954d-0d66-4b69-b6cd-9b4fc2352303
+  tls: true
+  tfo: false
+  skip-cert-verify: true
+  reality-opts:
+    public-key: f9D1ZzG6vP1HgjCaCIutbykWkab8VEDuitwuwaeuBgY
+    short-id: 4206512a
   servername: itunes.apple.com
   client-fingerprint: chrome
   network: ws
@@ -260,36 +240,69 @@ proxies:
       Host: itunes.apple.com
     v2ray-http-upgrade: false
   udp: true
-- name: '[VLESS] 216.236.51.44:1891'
-  server: 216.236.51.44
-  port: 1891
+- name: '[VLESS] 43.255.156.18:8443'
+  server: 43.255.156.18
+  port: 8443
   type: vless
-  uuid: e9923122-5d88-43f1-8548-5771d7750ef5
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
   tls: true
   tfo: false
   skip-cert-verify: true
-  servername: senflarelink-node-71i.pages.dev
+  servername: senflarelink-node-8f0f7s.pages.dev
   client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: senflarelink-node-71i.pages.dev
+      Host: senflarelink-node-8f0f7s.pages.dev
     v2ray-http-upgrade: false
   udp: true
-- name: '[VLESS] 38.207.172.59:28418'
-  server: 38.207.172.59
-  port: 28418
+- name: '[VLESS] 39.109.56.83:443'
+  server: 39.109.56.83
+  port: 443
   type: vless
-  uuid: e6552569-97ce-430c-a324-53ad1c546e05
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  tls: true
+  tfo: false
+  skip-cert-verify: true
+  servername: senflarelink-node-tzwzqq.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: senflarelink-node-tzwzqq.pages.dev
+    v2ray-http-upgrade: false
+  udp: true
+- name: '[VLESS] 107.149.82.48:443'
+  server: 107.149.82.48
+  port: 443
+  type: vless
+  uuid: 9bed887b-155e-4730-b9a3-9cc7528a3c86
   tls: true
   tfo: false
   flow: xtls-rprx-vision
   skip-cert-verify: true
   reality-opts:
-    public-key: mfxE6lW_fuPZKWtrySdTx9HOh0vtX3-7aMiYDCh2YCA
-    short-id: ddd21e20
-  servername: op.gg
+    public-key: JZmMksHj7k4gItNqXK-VD7-AJFk7t_JbJiBfOC5ZiTg
+    short-id: ffd2b2c83602c884
+  servername: www.17173.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: '[VLESS] 137.175.6.15:443'
+  server: 137.175.6.15
+  port: 443
+  type: vless
+  uuid: 2ff1811e-b948-43c4-8f43-2f0f004ced75
+  tls: true
+  tfo: false
+  flow: xtls-rprx-vision
+  skip-cert-verify: true
+  reality-opts:
+    public-key: -qa2Za31RKcgj6UhFXJAycyZlgZv1MTk813TKCajSnU
+    short-id: 757dc37bbfc27a79
+  servername: www.apple.com
   client-fingerprint: chrome
   network: tcp
   udp: true
@@ -304,5 +317,5 @@ proxies:
   tls: false
   skip-cert-verify: false
   udp: true
-update_time: 2026-12-01 05:17:59 UTC
+update_time: 2026-12-02 00:41:03 UTC
 source: auto-fetched
