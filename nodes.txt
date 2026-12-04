@@ -1,7 +1,5 @@
-# Updated at 2026-12-04 14:07:59 UTC
+# Updated at 2026-12-04 22:14:40 UTC
 trojan://38f169d6-d202-4b1b-8db8-e6eb1648f5cf@43.160.197.160:443?sni=43.160.197.160#%5BTROJAN%5D%2043.160.197.160%3A443
-vless://4201786b-d99b-4147-a5f0-20d47acddb81@136.148.208.221:443?security=tls&sni=136.148.208.221#%5BVLESS%5D%20136.148.208.221%3A443
-trojan://1234567890@202.61.195.167:443?sni=kfm-bn0.pages.dev#%5BTROJAN%5D%20202.61.195.167%3A443
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.63:19999#[SS] 202.50.253.63:19999
 vless://b4ec7f6b-b41e-4018-9f76-19204e138db9@139.162.91.182:443?security=tls&sni=itunes.apple.com&allowInsecure=1&type=ws&path=/ws&host=itunes.apple.com#%5BVLESS%5D%20139.162.91.182%3A443
 vless://40a4b915-5e6f-4316-9bb1-e899f30608e3@172.233.129.172:443?security=tls&sni=itunes.apple.com&allowInsecure=1&type=ws&path=/ws&host=itunes.apple.com#%5BVLESS%5D%20172.233.129.172%3A443

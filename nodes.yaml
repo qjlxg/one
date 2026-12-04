@@ -8,24 +8,6 @@ proxies:
   skip-cert-verify: false
   sni: 43.160.197.160
   udp: true
-- name: '[VLESS] 136.148.208.221:443'
-  type: vless
-  server: 136.148.208.221
-  port: 443
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  udp: true
-  tls: true
-  servername: 136.148.208.221
-  skip-cert-verify: false
-- name: '[TROJAN] 202.61.195.167:443'
-  type: trojan
-  server: 202.61.195.167
-  port: 443
-  password: '1234567890'
-  tls: true
-  skip-cert-verify: false
-  sni: kfm-bn0.pages.dev
-  udp: true
 - name: '[SS] 202.50.253.63:19999'
   server: 202.50.253.63
   port: 19999
@@ -303,5 +285,5 @@ proxies:
   tls: false
   skip-cert-verify: false
   udp: true
-update_time: 2026-12-04 14:07:59 UTC
+update_time: 2026-12-04 22:14:40 UTC
 source: auto-fetched
