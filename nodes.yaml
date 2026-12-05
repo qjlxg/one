@@ -442,5 +442,5 @@ proxies:
   tls: false
   skip-cert-verify: false
   udp: true
-update_time: 2026-12-05 05:07:03 UTC
+update_time: 2026-12-05 14:52:35 UTC
 source: auto-fetched
