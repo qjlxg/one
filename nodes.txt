@@ -1,12 +1,24 @@
-# Updated at 2026-12-05 22:04:59 UTC
-trojan://38f169d6-d202-4b1b-8db8-e6eb1648f5cf@43.160.197.160:443?sni=43.160.197.160#%5BTROJAN%5D%2043.160.197.160%3A443
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.63:19999#[SS] 202.50.253.63:19999
+# Updated at 2026-12-06 04:46:52 UTC
 vless://b4ec7f6b-b41e-4018-9f76-19204e138db9@139.162.91.182:443?security=tls&sni=itunes.apple.com&allowInsecure=1&type=ws&path=/ws&host=itunes.apple.com#%5BVLESS%5D%20139.162.91.182%3A443
 vless://40a4b915-5e6f-4316-9bb1-e899f30608e3@172.233.129.172:443?security=tls&sni=itunes.apple.com&allowInsecure=1&type=ws&path=/ws&host=itunes.apple.com#%5BVLESS%5D%20172.233.129.172%3A443
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.18:19999#[SS] 202.50.253.18:19999
-vless://8cfdacf8-e781-42f0-9872-8d1d22469de5@139.162.91.247:443?security=tls&sni=itunes.apple.com&allowInsecure=1&type=ws&path=/ws&host=itunes.apple.com#%5BVLESS%5D%20139.162.91.247%3A443
 vless://81f4e114-5a60-41b5-9038-8d742380c84f@172.105.197.24:443?security=tls&sni=itunes.apple.com&allowInsecure=1&type=ws&path=/ws&host=itunes.apple.com#%5BVLESS%5D%20172.105.197.24%3A443
+vless://8cfdacf8-e781-42f0-9872-8d1d22469de5@139.162.91.247:443?security=tls&sni=itunes.apple.com&allowInsecure=1&type=ws&path=/ws&host=itunes.apple.com#%5BVLESS%5D%20139.162.91.247%3A443
 vless://62fe4c8e-2620-478c-9c39-3d4e12848ff4@172.235.32.253:443?security=tls&sni=itunes.apple.com&allowInsecure=1&type=ws&path=/ws&host=itunes.apple.com#%5BVLESS%5D%20172.235.32.253%3A443
+vless://0f5e46f5-195b-4c70-b04d-b2471d715d9b@103.103.245.195:443?security=tls&sni=www.vollcloud.com&allowInsecure=1#%5BVLESS%5D%20103.103.245.195%3A443
+vless://fcfa5730-09b4-4d98-bb4b-86cbe9d73d48@sky2.tw.fastline0927.com:443?security=tls&sni=www.apple.com&allowInsecure=1#%5BVLESS%5D%20sky2.tw.fastline0927.com%3A443
+vless://9770c2ad-b14d-4830-87fd-6032331fdab9@xw1.tw.fastline0927.com:443?security=tls&sni=www.hdtou.com&allowInsecure=1#%5BVLESS%5D%20xw1.tw.fastline0927.com%3A443
+hysteria2://kmFFq58o-3S3CApfRMdeNjnA@sky2.tw.fastline0927.com:443?sni=sky2.tw.fastline0927.com#%5BHYSTERIA2%5D%20sky2.tw.fastline0927.com%3A443
+vless://9a5548a6-411f-40b0-884f-546e30771741@se1.tw.fastline0927.com:443?security=tls&sni=www.apple.com&allowInsecure=1#%5BVLESS%5D%20se1.tw.fastline0927.com%3A443
+hysteria2://VY9hhRzFmJB5-lsWGx7BZwop@se1.tw.fastline0927.com:443?sni=se1.tw.fastline0927.com#%5BHYSTERIA2%5D%20se1.tw.fastline0927.com%3A443
+vless://f3d6326a-795c-4cd7-bd2a-13ef05ec93a3@xw600.tw.fastinterbf.com:443?security=tls&sni=www.apple.com&allowInsecure=1#%5BVLESS%5D%20xw600.tw.fastinterbf.com%3A443
+hysteria2://APvw2anQUzbMc2SW8xa4dlyC@xw600.tw.fastinterbf.com:443?sni=xw600.tw.fastinterbf.com#%5BHYSTERIA2%5D%20xw600.tw.fastinterbf.com%3A443
+hysteria2://Bo9mapZ4CC6Xb4JQyWIWsyoF@ra1.us.fastinterbf.com:443?sni=ra1.us.fastinterbf.com#%5BHYSTERIA2%5D%20ra1.us.fastinterbf.com%3A443
+vless://5deae1c9-3e07-49ad-b71c-41bcd526796d@156.59.62.115:443?security=tls&sni=www.apple.com&allowInsecure=1#%5BVLESS%5D%20156.59.62.115%3A443
+hysteria2://N1_cT1DWTo8QV5q0GckpOynd@156.59.62.115:443?sni=my.zen.fastline0927.com#%5BHYSTERIA2%5D%20156.59.62.115%3A443
+vless://4f2a8d29-99ad-4775-a7a5-10f56a70414b@se1.kr.fastline0927.com:443?security=tls&sni=www.apple.com&allowInsecure=1#%5BVLESS%5D%20se1.kr.fastline0927.com%3A443
+hysteria2://N9kW-AdFjlHU9gmKKqGa0bxN@se1.kr.fastline0927.com:443?sni=se1.kr.fastline0927.com#%5BHYSTERIA2%5D%20se1.kr.fastline0927.com%3A443
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.63:19999#[SS] 202.50.253.63:19999
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.18:19999#[SS] 202.50.253.18:19999
 vless://d1c0feb6-2823-40cd-a86c-e3ed55e73ff2@106.52.219.230:20000?security=tls&sni=www.apple.com&allowInsecure=1#%5BVLESS%5D%20106.52.219.230%3A20000
 vless://6495846c-991c-4e99-a555-da4f06599c4b@103.234.53.85:443?security=tls&sni=www.apple.com&allowInsecure=1#%5BVLESS%5D%20103.234.53.85%3A443
 vless://6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35@sky1.tw.fastline0927.com:443?security=tls&sni=www.apple.com&allowInsecure=1#%5BVLESS%5D%20sky1.tw.fastline0927.com%3A443
@@ -19,13 +31,4 @@ vless://7858b795-6585-4b85-974b-2130209d16a8@se1.jp.fastline0927.com:443?securit
 hysteria2://h_JYIv3UPQtWnndOyzshsUNJ@cn2.jp.fastline0927.com:443?sni=cn2.jp.fastline0927.com#%5BHYSTERIA2%5D%20cn2.jp.fastline0927.com%3A443
 vless://35c12d8c-1bcd-48b1-a0fa-fa49e2bea388@156.59.254.122:443?security=tls&sni=www.apple.com&allowInsecure=1#%5BVLESS%5D%20156.59.254.122%3A443
 hysteria2://UTMHi2CdZDhmWKEeBcdL9r3q@156.59.254.122:443?sni=sg.zen.fastline0927.com#%5BHYSTERIA2%5D%20156.59.254.122%3A443
-vless://61e3954d-0d66-4b69-b6cd-9b4fc2352303@172.233.142.149:443?security=tls&sni=itunes.apple.com&allowInsecure=1&type=ws&path=/ws&host=itunes.apple.com#%5BVLESS%5D%20172.233.142.149%3A443
-vless://3c986496-0031-48fb-a2dd-8242be04f2c0@191.223.39.67:443?security=tls&sni=www.17173.com&allowInsecure=1#%5BVLESS%5D%20191.223.39.67%3A443
-vless://3a424eaf-1f63-4a85-8caf-a903fbb88c22@107.149.82.48:443?security=tls&sni=www.17173.com&allowInsecure=1#%5BVLESS%5D%20107.149.82.48%3A443
-vless://dcbed588-dbd7-4d93-b529-4eea00aaf6cd@107.148.2.17:443?security=tls&sni=www.52pk.com&allowInsecure=1#%5BVLESS%5D%20107.148.2.17%3A443
-vless://46e9a934-6a89-48c2-9832-38cfc70ea8d9@172.81.96.14:443?security=tls&sni=www.17173.com&allowInsecure=1#%5BVLESS%5D%20172.81.96.14%3A443
-vless://9807bb01-3d9c-4c8d-97d9-b91dbada1786@107.149.126.16:443?security=tls&sni=www.52pk.com&allowInsecure=1#%5BVLESS%5D%20107.149.126.16%3A443
-vless://46e9a934-6a89-48c2-9832-38cfc70ea8d9@107.149.188.186:443?security=tls&sni=www.52pk.com&allowInsecure=1#%5BVLESS%5D%20107.149.188.186%3A443
-vless://6c42fef6-9438-4d14-84f0-8937e30cd00c@104.192.82.14:443?security=tls&sni=www.17173.com&allowInsecure=1#%5BVLESS%5D%20104.192.82.14%3A443
-vless://b21a60ef-9042-42c8-bb13-160528ea19c6@172.233.139.212:443?security=tls&sni=itunes.apple.com&allowInsecure=1&type=ws&path=/ws&host=itunes.apple.com#%5BVLESS%5D%20172.233.139.212%3A443
 vmess://eyJ2IjogIjIiLCAicHMiOiAiW1ZNRVNTXSAxOTIuMC4yLjE6MSIsICJhZGQiOiAiMTkyLjAuMi4xIiwgInBvcnQiOiAiMSIsICJpZCI6ICI2YzZhMDYyNS1hYzNmLTRiZDgtOWNjOC0wNTQ1ZTRlMTE0MDkiLCAiYWlkIjogIjAiLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogIiIsICJzbmkiOiAiIn0=
