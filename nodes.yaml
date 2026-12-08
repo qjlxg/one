@@ -99,6 +99,81 @@ proxies:
       Host: itunes.apple.com
     v2ray-http-upgrade: false
   udp: true
+- name: '[VLESS] 216.236.51.62:1891'
+  server: 216.236.51.62
+  port: 1891
+  type: vless
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  tls: true
+  tfo: false
+  skip-cert-verify: true
+  servername: senflarelink-node-ze0qm5.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: senflarelink-node-ze0qm5.pages.dev
+    v2ray-http-upgrade: false
+  udp: true
+- name: '[VLESS] 211.219.251.27:18245'
+  server: 211.219.251.27
+  port: 18245
+  type: vless
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  tls: true
+  tfo: false
+  skip-cert-verify: true
+  servername: senflarelink-node-l0zzug.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: senflarelink-node-l0zzug.pages.dev
+    v2ray-http-upgrade: false
+  udp: true
+- name: '[VLESS] 52.197.247.0:443'
+  server: 52.197.247.0
+  port: 443
+  type: vless
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  tls: true
+  tfo: false
+  skip-cert-verify: true
+  servername: senflarelink-node-4ov84o.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: senflarelink-node-4ov84o.pages.dev
+    v2ray-http-upgrade: false
+  udp: true
+- name: '[TROJAN] zhilegelian444.bpca2026.top:443'
+  server: zhilegelian444.bpca2026.top
+  port: 443
+  type: trojan
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  sni: zhilegelian444.bpca2026.top
+  skip-cert-verify: true
+  udp: true
+- name: '[VLESS] 107.149.188.123:443'
+  server: 107.149.188.123
+  port: 443
+  type: vless
+  uuid: 4778eb4d-21e3-4c19-96e5-75c838ca5921
+  tls: true
+  tfo: false
+  flow: xtls-rprx-vision
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
+    short-id: d775f62d2182fd20
+  servername: www.17173.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
 - name: '[VMESS] 192.0.2.1:1'
   type: vmess
   server: 192.0.2.1
@@ -110,5 +185,5 @@ proxies:
   tls: false
   skip-cert-verify: false
   udp: true
-update_time: 2026-12-08 05:53:23 UTC
+update_time: 2026-12-08 17:24:57 UTC
 source: auto-fetched
