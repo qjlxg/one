@@ -99,6 +99,94 @@ proxies:
       Host: itunes.apple.com
     v2ray-http-upgrade: false
   udp: true
+- name: '[TROJAN] zhilegelian444.bpca2026.top:443'
+  server: zhilegelian444.bpca2026.top
+  port: 443
+  type: trojan
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  sni: zhilegelian444.bpca2026.top
+  skip-cert-verify: true
+  udp: true
+- name: '[VLESS] 45.76.100.165:443'
+  server: 45.76.100.165
+  port: 443
+  type: vless
+  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
+  tls: true
+  tfo: false
+  skip-cert-verify: true
+  reality-opts:
+    public-key: GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A
+    short-id: 9dde1fdb
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+    v2ray-http-upgrade: false
+  udp: true
+- name: '[TROJAN] hkff.fzvip1.com:27110'
+  server: hkff.fzvip1.com
+  port: 27110
+  type: trojan
+  password: 9ec9f3de-cb43-418e-9377-22e5e404c784
+  sni: www.biliimg.com
+  skip-cert-verify: true
+  udp: true
+- name: '[VLESS] 191.223.39.121:443'
+  server: 191.223.39.121
+  port: 443
+  type: vless
+  uuid: 523e6fa2-9900-416b-b158-8dd2f5b13cdc
+  tls: true
+  tfo: false
+  flow: xtls-rprx-vision
+  skip-cert-verify: true
+  reality-opts:
+    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
+    short-id: c6b71ca78e0b8edf
+  servername: www.17173.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: '[VLESS] 172.235.51.71:443'
+  server: 172.235.51.71
+  port: 443
+  type: vless
+  uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
+  tls: true
+  tfo: false
+  skip-cert-verify: true
+  reality-opts:
+    public-key: rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8
+    short-id: 4bf84b30
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+    v2ray-http-upgrade: false
+  udp: true
+- name: '[VLESS] 107.149.188.123:443'
+  server: 107.149.188.123
+  port: 443
+  type: vless
+  uuid: fc1f175c-e90b-436f-8814-f4a742e6fa0e
+  tls: true
+  tfo: false
+  flow: xtls-rprx-vision
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
+    short-id: d775f62d2182fd20
+  servername: www.17173.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
 - name: '[VLESS] 216.236.51.62:1891'
   server: 216.236.51.62
   port: 1891
@@ -150,30 +238,6 @@ proxies:
       Host: senflarelink-node-4ov84o.pages.dev
     v2ray-http-upgrade: false
   udp: true
-- name: '[TROJAN] zhilegelian444.bpca2026.top:443'
-  server: zhilegelian444.bpca2026.top
-  port: 443
-  type: trojan
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  sni: zhilegelian444.bpca2026.top
-  skip-cert-verify: true
-  udp: true
-- name: '[VLESS] 107.149.188.123:443'
-  server: 107.149.188.123
-  port: 443
-  type: vless
-  uuid: 4778eb4d-21e3-4c19-96e5-75c838ca5921
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
-    short-id: d775f62d2182fd20
-  servername: www.17173.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
 - name: '[VMESS] 192.0.2.1:1'
   type: vmess
   server: 192.0.2.1
@@ -185,5 +249,5 @@ proxies:
   tls: false
   skip-cert-verify: false
   udp: true
-update_time: 2026-12-09 03:00:36 UTC
+update_time: 2026-12-09 19:38:04 UTC
 source: auto-fetched
