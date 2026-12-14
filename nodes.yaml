@@ -147,6 +147,106 @@ proxies:
       Host: itunes.apple.com
     v2ray-http-upgrade: false
   udp: true
+- name: '[VLESS] 191.223.39.187:443'
+  server: 191.223.39.187
+  port: 443
+  type: vless
+  uuid: 57551bb5-f879-46aa-842a-f3601269b195
+  tls: true
+  tfo: false
+  flow: xtls-rprx-vision
+  skip-cert-verify: true
+  reality-opts:
+    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
+    short-id: c6b71ca78e0b8edf
+  servername: www.17173.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: '[VLESS] 139.162.91.137:443'
+  server: 139.162.91.137
+  port: 443
+  type: vless
+  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
+  tls: true
+  tfo: false
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
+    short-id: 0c0c806b
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+    v2ray-http-upgrade: false
+  udp: true
+- name: '[TROJAN] f01.fzvip1.com:27200'
+  server: f01.fzvip1.com
+  port: 27200
+  type: trojan
+  password: fad9c91a-2f3e-4c44-aa99-d46d695575f0
+  sni: www.biliimg.com
+  skip-cert-verify: true
+  udp: true
+- name: '[VLESS] 107.149.188.44:443'
+  server: 107.149.188.44
+  port: 443
+  type: vless
+  uuid: 2ff1811e-b948-43c4-8f43-2f0f004ced75
+  tls: true
+  tfo: false
+  flow: xtls-rprx-vision
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
+    short-id: d775f62d2182fd20
+  servername: www.17173.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: '[VLESS] 104.192.82.14:443'
+  server: 104.192.82.14
+  port: 443
+  type: vless
+  uuid: 47a3fa93-16a5-4134-bb22-c3ce7a2a9205
+  tls: true
+  tfo: false
+  flow: xtls-rprx-vision
+  skip-cert-verify: true
+  reality-opts:
+    public-key: k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M
+    short-id: 664f6c2dcbea3b3d
+  servername: www.17173.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: '[TROJAN] f01.fzvip1.com:27160'
+  server: f01.fzvip1.com
+  port: 27160
+  type: trojan
+  password: fad9c91a-2f3e-4c44-aa99-d46d695575f0
+  sni: www.biliimg.com
+  skip-cert-verify: true
+  udp: true
+- name: '[VLESS] 107.149.126.23:443'
+  server: 107.149.126.23
+  port: 443
+  type: vless
+  uuid: fc1f175c-e90b-436f-8814-f4a742e6fa0e
+  tls: true
+  tfo: false
+  flow: xtls-rprx-vision
+  skip-cert-verify: true
+  reality-opts:
+    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
+    short-id: bd4d01addd9e9d51
+  servername: www.17173.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
 - name: '[VLESS] 191.223.39.246:443'
   server: 191.223.39.246
   port: 443
@@ -231,5 +331,5 @@ proxies:
   tls: false
   skip-cert-verify: false
   udp: true
-update_time: 2026-12-13 20:35:07 UTC
+update_time: 2026-12-14 09:14:58 UTC
 source: auto-fetched
