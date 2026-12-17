@@ -207,6 +207,58 @@ proxies:
       Host: itunes.apple.com
     v2ray-http-upgrade: false
   udp: true
+- name: '[VMESS] 136.176.200.8:1270'
+  server: 136.176.200.8
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+  udp: true
+- name: '[VMESS] 163.8.44.8:1270'
+  server: 163.8.44.8
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+  udp: true
+- name: '[VMESS] 87.83.171.8:1270'
+  server: 87.83.171.8
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+  udp: true
+- name: '[VLESS] 151.247.44.16:52014'
+  server: 151.247.44.16
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  tfo: false
+  flow: xtls-rprx-vision
+  skip-cert-verify: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
+  udp: true
 - name: '[VLESS] 155.117.141.7:52014'
   server: 155.117.141.7
   port: 52014
@@ -258,162 +310,6 @@ proxies:
   client-fingerprint: random
   network: tcp
   udp: true
-- name: '[VLESS] 48.102.167.68:443'
-  server: 48.102.167.68
-  port: 443
-  type: vless
-  uuid: 9f6cb107-93db-4b1a-baf8-8b557d9f0921
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: JU4raPtQVSMnDE7qcak9XI4Eo4DHOfqtT8Gef43uQV8
-    short-id: b79e34c67850ba15
-  servername: www.asus.com
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
-- name: '[VLESS] 78.47.57.251:443'
-  server: 78.47.57.251
-  port: 443
-  type: vless
-  uuid: df51af29-7422-4aa7-84ce-6b3a02f06572
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: XlmKBwO7OHMchXlNNntDNZ9de946d3_2ot8R-mPZmXE
-    short-id: a7eaa85e1caf87f3
-  servername: www.asus.com
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
-- name: '[VLESS] 5.161.29.23:443'
-  server: 5.161.29.23
-  port: 443
-  type: vless
-  uuid: cdb5ab76-8610-45d9-b22d-dbb351e2b135
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: IYPQm99cxRVVB_mrSBDHwfcuuCLBN0VtBmVf7Ad8Gjk
-    short-id: f79125b987dc2e81
-  servername: www.python.org
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
-- name: '[VLESS] 91.98.98.152:443'
-  server: 91.98.98.152
-  port: 443
-  type: vless
-  uuid: e3861ee2-1512-496c-bd5f-c49ca2608776
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk
-    short-id: 158e0d07275f5969
-  servername: www.asus.com
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
-- name: '[TROJAN] f01.fzvip1.com:27120'
-  server: f01.fzvip1.com
-  port: 27120
-  type: trojan
-  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
-  sni: www.biliimg.com
-  skip-cert-verify: true
-  udp: true
-- name: '[VMESS] 178.83.114.96:11371'
-  server: 178.83.114.96
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
-- name: '[VMESS] 178.83.114.62:1270'
-  server: 178.83.114.62
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
-- name: '[VLESS] 107.148.1.36:443'
-  server: 107.148.1.36
-  port: 443
-  type: vless
-  uuid: d965e537-4647-4861-8e1e-186c8361c78d
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: bV_aPGlygkKzS8pTeDnO5wMSKYyPPwMD-2onTzzFj2Y
-    short-id: 8cba9f8699227340
-  servername: www.17173.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: '[VMESS] 151.247.44.6:11371'
-  server: 151.247.44.6
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
-- name: '[VMESS] 151.247.44.8:1270'
-  server: 151.247.44.8
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
-- name: '[VLESS] 107.149.126.53:443'
-  server: 107.149.126.53
-  port: 443
-  type: vless
-  uuid: fc1f175c-e90b-436f-8814-f4a742e6fa0e
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
-    short-id: bd4d01addd9e9d51
-  servername: www.17173.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: '[TROJAN] f01.fzvip1.com:27190'
-  server: f01.fzvip1.com
-  port: 27190
-  type: trojan
-  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
-  sni: www.biliimg.com
-  skip-cert-verify: true
-  udp: true
 - name: '[VMESS] 192.0.2.1:1'
   type: vmess
   server: 192.0.2.1
@@ -425,5 +321,5 @@ proxies:
   tls: false
   skip-cert-verify: false
   udp: true
-update_time: 2026-12-16 23:38:14 UTC
+update_time: 2026-12-17 03:51:36 UTC
 source: auto-fetched
