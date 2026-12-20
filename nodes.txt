@@ -1,4 +1,4 @@
-# Updated at 2026-12-20 14:57:17 UTC
+# Updated at 2026-12-20 18:59:36 UTC
 vless://b4ec7f6b-b41e-4018-9f76-19204e138db9@139.162.91.182:443?security=tls&sni=itunes.apple.com&allowInsecure=1&type=ws&path=/ws&host=itunes.apple.com#%5BVLESS%5D%20139.162.91.182%3A443
 vless://40a4b915-5e6f-4316-9bb1-e899f30608e3@172.233.129.172:443?security=tls&sni=itunes.apple.com&allowInsecure=1&type=ws&path=/ws&host=itunes.apple.com#%5BVLESS%5D%20172.233.129.172%3A443
 vless://81f4e114-5a60-41b5-9038-8d742380c84f@172.105.197.24:443?security=tls&sni=itunes.apple.com&allowInsecure=1&type=ws&path=/ws&host=itunes.apple.com#%5BVLESS%5D%20172.105.197.24%3A443
