@@ -282,42 +282,6 @@ proxies:
   client-fingerprint: random
   network: tcp
   udp: true
-- name: '[VMESS] 136.176.200.8:1270'
-  server: 136.176.200.8
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  client-fingerprint: chrome
-  udp: true
-- name: '[VMESS] 163.8.44.8:1270'
-  server: 163.8.44.8
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  client-fingerprint: chrome
-  udp: true
-- name: '[VMESS] 87.83.171.8:1270'
-  server: 87.83.171.8
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  client-fingerprint: chrome
-  udp: true
 - name: '[VMESS] 192.0.2.1:1'
   type: vmess
   server: 192.0.2.1
@@ -329,5 +293,5 @@ proxies:
   tls: false
   skip-cert-verify: false
   udp: true
-update_time: 2026-12-19 23:38:25 UTC
+update_time: 2026-12-20 02:46:22 UTC
 source: auto-fetched
