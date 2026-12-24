@@ -207,6 +207,96 @@ proxies:
       Host: itunes.apple.com
     v2ray-http-upgrade: false
   udp: true
+- name: '[VLESS] 191.223.39.246:443'
+  server: 191.223.39.246
+  port: 443
+  type: vless
+  uuid: 6115a219-1b32-4217-bbc3-af026fbac5af
+  tls: true
+  tfo: false
+  flow: xtls-rprx-vision
+  skip-cert-verify: true
+  reality-opts:
+    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
+    short-id: c6b71ca78e0b8edf
+  servername: www.17173.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: '[TROJAN] 177.2.20.83:36778'
+  server: 177.2.20.83
+  port: 36778
+  type: trojan
+  password: dd2f6b2f-2813-4670-8019-dc557bec628e
+  sni: www.lamer.com
+  skip-cert-verify: true
+  udp: true
+- name: '[VLESS] 107.149.188.175:443'
+  server: 107.149.188.175
+  port: 443
+  type: vless
+  uuid: 10bdeec5-e1b6-4a31-9e03-2061b8268317
+  tls: true
+  tfo: false
+  flow: xtls-rprx-vision
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
+    short-id: d775f62d2182fd20
+  servername: www.17173.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: '[VLESS] 107.149.126.16:443'
+  server: 107.149.126.16
+  port: 443
+  type: vless
+  uuid: 239ae7ba-9151-49c4-adc8-db3176cf54c6
+  tls: true
+  tfo: false
+  flow: xtls-rprx-vision
+  skip-cert-verify: true
+  reality-opts:
+    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
+    short-id: bd4d01addd9e9d51
+  servername: www.17173.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: '[VLESS] 104.233.251.175:443'
+  server: 104.233.251.175
+  port: 443
+  type: vless
+  uuid: f5c27034-2bb1-4ed4-852f-807376286b78
+  tls: true
+  tfo: false
+  flow: xtls-rprx-vision
+  skip-cert-verify: true
+  reality-opts:
+    public-key: v9ps4FHYtHJtJTYOdiNHhtUvllNkLVLKOnGidDvvlh4
+    short-id: 8bf0455972fa9141
+  servername: www.17173.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: '[VMESS] 176.116.35.17:1270'
+  server: 176.116.35.17
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
+- name: '[SS] 216.122.186.45:19999'
+  server: 216.122.186.45
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: '[VMESS] 178.93.212.96:11371'
   server: 178.93.212.96
   port: 11371
@@ -346,5 +436,5 @@ proxies:
   tls: false
   skip-cert-verify: false
   udp: true
-update_time: 2026-12-23 18:23:36 UTC
+update_time: 2026-12-24 01:00:21 UTC
 source: auto-fetched
