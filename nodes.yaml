@@ -207,6 +207,123 @@ proxies:
       Host: itunes.apple.com
     v2ray-http-upgrade: false
   udp: true
+- name: '[VLESS] 107.149.188.175:443'
+  server: 107.149.188.175
+  port: 443
+  type: vless
+  uuid: 10bdeec5-e1b6-4a31-9e03-2061b8268317
+  tls: true
+  tfo: false
+  flow: xtls-rprx-vision
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
+    short-id: d775f62d2182fd20
+  servername: www.17173.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: '[VLESS] 172.81.96.29:443'
+  server: 172.81.96.29
+  port: 443
+  type: vless
+  uuid: bea9bffa-cac4-495a-9e69-ac29a4271b45
+  tls: true
+  tfo: false
+  flow: xtls-rprx-vision
+  skip-cert-verify: true
+  reality-opts:
+    public-key: L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw
+    short-id: 6fe1b8edbe2e29e7
+  servername: www.17173.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: '[VLESS] 191.223.39.79:443'
+  server: 191.223.39.79
+  port: 443
+  type: vless
+  uuid: a406f62a-d043-4660-8ea2-4501462e8032
+  tls: true
+  tfo: false
+  flow: xtls-rprx-vision
+  skip-cert-verify: true
+  reality-opts:
+    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
+    short-id: c6b71ca78e0b8edf
+  servername: www.17173.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: '[VMESS] 91.124.168.6:11371'
+  server: 91.124.168.6
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
+- name: '[SS] 91.124.168.9:19999'
+  server: 91.124.168.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[VLESS] 91.124.168.7:52014'
+  server: 91.124.168.7
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  tfo: false
+  flow: xtls-rprx-vision
+  skip-cert-verify: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
+  udp: true
+- name: '[VMESS] 188.208.49.15:11371'
+  server: 188.208.49.15
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
+- name: '[TROJAN] 38.106.19.247:22301'
+  server: 38.106.19.247
+  port: 22301
+  type: trojan
+  password: fa44af33-4a12-4967-838a-23cbf2c1b21f
+  sni: qwec35.sadmartini.com
+  skip-cert-verify: true
+  udp: true
+- name: '[VLESS] 137.175.6.35:443'
+  server: 137.175.6.35
+  port: 443
+  type: vless
+  uuid: b499719d-ce72-4ffc-afb8-dfef20a971fc
+  tls: true
+  tfo: false
+  flow: xtls-rprx-vision
+  skip-cert-verify: true
+  reality-opts:
+    public-key: -qa2Za31RKcgj6UhFXJAycyZlgZv1MTk813TKCajSnU
+    short-id: 757dc37bbfc27a79
+  servername: www.apple.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
 - name: '[VLESS] 191.223.39.246:443'
   server: 191.223.39.246
   port: 443
@@ -230,22 +347,6 @@ proxies:
   password: dd2f6b2f-2813-4670-8019-dc557bec628e
   sni: www.lamer.com
   skip-cert-verify: true
-  udp: true
-- name: '[VLESS] 107.149.188.175:443'
-  server: 107.149.188.175
-  port: 443
-  type: vless
-  uuid: 10bdeec5-e1b6-4a31-9e03-2061b8268317
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
-    short-id: d775f62d2182fd20
-  servername: www.17173.com
-  client-fingerprint: chrome
-  network: tcp
   udp: true
 - name: '[VLESS] 107.149.126.16:443'
   server: 107.149.126.16
@@ -308,5 +409,5 @@ proxies:
   tls: false
   skip-cert-verify: false
   udp: true
-update_time: 2026-12-25 18:03:04 UTC
+update_time: 2026-12-26 00:44:19 UTC
 source: auto-fetched
