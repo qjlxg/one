@@ -545,5 +545,5 @@ proxies:
   tls: false
   skip-cert-verify: false
   udp: true
-update_time: 2026-12-29 05:14:48 UTC
+update_time: 2026-12-29 14:11:50 UTC
 source: auto-fetched
